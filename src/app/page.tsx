@@ -6,8 +6,8 @@ export default function Page() {
     <div>
       <figure className="md:flex bg-slate-100 rounded-xl p-8 md:p-0 dark:bg-slate-800">
         <Image
-          src="/profile.png"
-          alt="Picture of the author"
+          src="/tysar.jpg"
+          alt="tysar.jpg"
           width={500}
           height={500}
           className="w-24 h-24 md:w-48 md:h-auto md:rounded-none rounded-full mx-auto"
@@ -19,7 +19,7 @@ export default function Page() {
             </p>
           </blockquote>
           <figcaption className="font-medium">
-            <div className="text-sky-500 dark:text-sky-400">Sarah Dayan</div>
+            <div className="text-sky-500 dark:text-sky-400">tysar.jpg</div>
             <div className="text-slate-700 dark:text-slate-500">
               Staff Engineer, Algolia
             </div>
